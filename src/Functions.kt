@@ -1,3 +1,5 @@
+fun students(name: Any) {}
+
 fun main() {
 
     //Standard Library Functions - Already exist
@@ -9,16 +11,14 @@ fun main() {
     println(num)
 
     day()
-    students(name: "John", age: 7)
-
-
+    students(name = "John", age = 7)  // ✅ Fixed: use = not :
 }
 
 //User-Defined Functions
-fun day (){
+fun day() {
     println("Today is Wednesday")
 }
 
-fun students (name : String, age : Int){
-    println("$name is $age yeaes old")
+fun students(name: String, age: Int) {
+    println("$name is $age years old")
 }
